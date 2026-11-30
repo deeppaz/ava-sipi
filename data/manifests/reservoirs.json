@@ -3,7 +3,7 @@
   "version": "20261109T1218",
   "generatedAt": "2026-11-09T12:18:02Z",
   "sourceUpdatedAt": "2026-10-01T00:00:00Z",
-  "stale": false,
+  "stale": true,
   "artifacts": [
     {
       "kind": "json",
@@ -43,7 +43,7 @@
       }
     ]
   },
-  "failures": 2,
+  "failures": 3,
   "sample": false,
   "versions": [
     "20261109T1218",

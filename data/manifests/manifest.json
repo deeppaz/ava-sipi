@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T14:28:48Z",
+  "generatedAt": "2026-11-30T14:50:25Z",
   "layers": {
     "rivers": {
       "id": "rivers",
@@ -155,16 +155,22 @@
     },
     "gauges": {
       "id": "gauges",
-      "version": "20261130T1314",
-      "generatedAt": "2026-11-30T13:14:27Z",
-      "sourceUpdatedAt": "2026-11-30T13:15:00Z",
+      "version": "20261130T1441",
+      "generatedAt": "2026-11-30T14:41:56Z",
+      "sourceUpdatedAt": "2026-11-30T14:45:00Z",
       "stale": false,
       "artifacts": [
         {
           "kind": "json",
-          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261130T1314/latest.json",
-          "bytes": 3211674,
+          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261130T1441/latest.json",
+          "bytes": 3208811,
           "name": "latest"
+        },
+        {
+          "kind": "json",
+          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261130T1441/stats.json",
+          "bytes": 6936145,
+          "name": "stats"
         },
         {
           "kind": "json",
@@ -173,15 +179,9 @@
           "name": "noaa"
         },
         {
-          "kind": "json",
-          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261123T1348/stats.json",
-          "bytes": 6935201,
-          "name": "stats"
-        },
-        {
           "kind": "parquet",
-          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261123T1348/stations.parquet",
-          "bytes": 6190152,
+          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261130T1441/stations.parquet",
+          "bytes": 6193068,
           "name": "stations"
         }
       ],
@@ -230,6 +230,7 @@
       "failures": 0,
       "sample": false,
       "versions": [
+        "20261130T1441",
         "20261130T1314",
         "20261130T1313",
         "20261130T0254",
@@ -628,8 +629,7 @@
         "20261008T2048",
         "20261008T2046",
         "20261008T1528",
-        "20261008T1525",
-        "20261008T0754"
+        "20261008T1525"
       ],
       "notes": []
     },
@@ -1072,7 +1072,7 @@
       "version": "20261109T1218",
       "generatedAt": "2026-11-09T12:18:02Z",
       "sourceUpdatedAt": "2026-10-01T00:00:00Z",
-      "stale": false,
+      "stale": true,
       "artifacts": [
         {
           "kind": "json",
@@ -1112,7 +1112,7 @@
           }
         ]
       },
-      "failures": 2,
+      "failures": 3,
       "sample": false,
       "versions": [
         "20261109T1218",
