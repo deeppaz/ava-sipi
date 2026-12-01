@@ -1,26 +1,26 @@
 {
   "id": "rivers",
-  "version": "20261130T1407",
-  "generatedAt": "2026-11-30T14:07:54Z",
-  "sourceUpdatedAt": "2026-11-30T00:00:00Z",
+  "version": "20261201T2143",
+  "generatedAt": "2026-12-01T21:43:25Z",
+  "sourceUpdatedAt": "2026-12-01T00:00:00Z",
   "stale": false,
   "artifacts": [
     {
       "kind": "json",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/rivers/20261130T1407/cells.json",
-      "bytes": 185643,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/rivers/20261201T2143/cells.json",
+      "bytes": 185598,
       "name": "cells"
     },
     {
       "kind": "parquet",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/discharge/20261130T1407/20261130.parquet",
-      "bytes": 153772,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/discharge/20261201T2143/20261201.parquet",
+      "bytes": 154180,
       "name": "discharge"
     },
     {
       "kind": "json",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/discharge/20261130T1407/20261130.json",
-      "bytes": 524595,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/discharge/20261201T2143/20261201.json",
+      "bytes": 525419,
       "name": "discharge-json"
     },
     {
@@ -51,6 +51,7 @@
   "failures": 0,
   "sample": false,
   "versions": [
+    "20261201T2143",
     "20261130T1407",
     "20261129T1218",
     "20261128T1205",
