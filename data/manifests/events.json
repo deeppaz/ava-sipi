@@ -1,14 +1,14 @@
 {
   "id": "events",
-  "version": "20261205T1842",
-  "generatedAt": "2026-12-05T18:42:51Z",
-  "sourceUpdatedAt": "2026-12-05T15:38:12Z",
+  "version": "20261206T0039",
+  "generatedAt": "2026-12-06T00:39:31Z",
+  "sourceUpdatedAt": "2026-12-06T00:35:17Z",
   "stale": false,
   "artifacts": [
     {
       "kind": "geojson",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/events/20261205T1842/current.geojson",
-      "bytes": 38474,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/events/20261206T0039/current.geojson",
+      "bytes": 37858,
       "name": "current"
     }
   ],
@@ -27,6 +27,7 @@
   "failures": 0,
   "sample": false,
   "versions": [
+    "20261206T0039",
     "20261205T1842",
     "20261205T0950",
     "20261205T0139",
@@ -425,8 +426,7 @@
     "20260910T1949",
     "20260910T1718",
     "20260910T1338",
-    "20260910T0908",
-    "20260910T0426"
+    "20260910T0908"
   ],
   "notes": [
     "events.window30d"
