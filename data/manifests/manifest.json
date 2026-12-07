@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-07T04:43:32Z",
+  "generatedAt": "2026-12-07T14:14:19Z",
   "layers": {
     "rivers": {
       "id": "rivers",
-      "version": "20261206T1218",
-      "generatedAt": "2026-12-06T12:18:49Z",
-      "sourceUpdatedAt": "2026-12-06T00:00:00Z",
+      "version": "20261207T1356",
+      "generatedAt": "2026-12-07T13:56:51Z",
+      "sourceUpdatedAt": "2026-12-07T00:00:00Z",
       "stale": false,
       "artifacts": [
         {
           "kind": "json",
-          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/rivers/20261206T1218/cells.json",
-          "bytes": 185552,
+          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/rivers/20261207T1356/cells.json",
+          "bytes": 185554,
           "name": "cells"
         },
         {
           "kind": "parquet",
-          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/discharge/20261206T1218/20261206.parquet",
-          "bytes": 154793,
+          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/discharge/20261207T1356/20261207.parquet",
+          "bytes": 154870,
           "name": "discharge"
         },
         {
           "kind": "json",
-          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/discharge/20261206T1218/20261206.json",
-          "bytes": 525070,
+          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/discharge/20261207T1356/20261207.json",
+          "bytes": 524669,
           "name": "discharge-json"
         },
         {
@@ -54,6 +54,7 @@
       "failures": 0,
       "sample": false,
       "versions": [
+        "20261207T1356",
         "20261206T1218",
         "20261205T1222",
         "20261204T0439",
@@ -2840,14 +2841,14 @@
     },
     "drought": {
       "id": "drought",
-      "version": "20261206T1240",
-      "generatedAt": "2026-12-06T12:40:30Z",
+      "version": "20261207T1414",
+      "generatedAt": "2026-12-07T14:14:04Z",
       "sourceUpdatedAt": "2026-11-11T00:00:00Z",
       "stale": false,
       "artifacts": [
         {
           "kind": "png",
-          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/drought/20261206T1240/cdi.png",
+          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/drought/20261207T1414/cdi.png",
           "bytes": 32755,
           "name": "cdi",
           "bbox": [
@@ -2859,7 +2860,7 @@
         },
         {
           "kind": "raster-pmtiles",
-          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/drought/20261206T1240/cdi.pmtiles",
+          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/drought/20261207T1414/cdi.pmtiles",
           "bytes": 1260848,
           "name": "cdi-tiles"
         }
@@ -2898,6 +2899,7 @@
       "failures": 0,
       "sample": false,
       "versions": [
+        "20261207T1414",
         "20261206T1240",
         "20261205T1243",
         "20261204T0448",
