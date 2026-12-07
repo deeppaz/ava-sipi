@@ -1,27 +1,27 @@
 {
   "id": "gauges",
-  "version": "20261207T1424",
-  "generatedAt": "2026-12-07T14:24:56Z",
-  "sourceUpdatedAt": "2026-12-07T14:35:00Z",
+  "version": "20261207T1625",
+  "generatedAt": "2026-12-07T16:25:40Z",
+  "sourceUpdatedAt": "2026-12-07T16:30:00Z",
   "stale": false,
   "artifacts": [
     {
       "kind": "json",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261207T1424/latest.json",
-      "bytes": 3200004,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261207T1625/latest.json",
+      "bytes": 3196909,
       "name": "latest"
-    },
-    {
-      "kind": "json",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261207T1424/stats.json",
-      "bytes": 6936538,
-      "name": "stats"
     },
     {
       "kind": "json",
       "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/latest/noaa.json",
       "bytes": 3033964,
       "name": "noaa"
+    },
+    {
+      "kind": "json",
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261207T1424/stats.json",
+      "bytes": 6936538,
+      "name": "stats"
     },
     {
       "kind": "parquet",
@@ -75,6 +75,7 @@
   "failures": 0,
   "sample": false,
   "versions": [
+    "20261207T1625",
     "20261207T1424",
     "20261207T0442",
     "20261206T2333",
@@ -473,8 +474,7 @@
     "20261011T2331",
     "20261011T1948",
     "20261011T1945",
-    "20261011T1544",
-    "20261011T0904"
+    "20261011T1544"
   ],
   "notes": []
 }
