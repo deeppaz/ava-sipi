@@ -1,13 +1,13 @@
 {
   "id": "drought",
-  "version": "20261210T1902",
-  "generatedAt": "2026-12-10T19:02:41Z",
+  "version": "20261211T2016",
+  "generatedAt": "2026-12-11T20:16:15Z",
   "sourceUpdatedAt": "2026-11-21T00:00:00Z",
   "stale": false,
   "artifacts": [
     {
       "kind": "png",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/drought/20261210T1902/cdi.png",
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/drought/20261211T2016/cdi.png",
       "bytes": 31598,
       "name": "cdi",
       "bbox": [
@@ -19,7 +19,7 @@
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/drought/20261210T1902/cdi.pmtiles",
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/drought/20261211T2016/cdi.pmtiles",
       "bytes": 1192708,
       "name": "cdi-tiles"
     }
@@ -58,6 +58,7 @@
   "failures": 0,
   "sample": false,
   "versions": [
+    "20261211T2016",
     "20261210T1902",
     "20261209T1726",
     "20261208T1502",
