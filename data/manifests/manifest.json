@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T20:10:06Z",
+  "generatedAt": "2026-12-14T20:11:23Z",
   "layers": {
     "rivers": {
       "id": "rivers",
@@ -168,16 +168,22 @@
     },
     "gauges": {
       "id": "gauges",
-      "version": "20261214T1418",
-      "generatedAt": "2026-12-14T14:18:31Z",
-      "sourceUpdatedAt": "2026-12-14T14:30:00Z",
+      "version": "20261214T2010",
+      "generatedAt": "2026-12-14T20:10:48Z",
+      "sourceUpdatedAt": "2026-12-14T20:20:00Z",
       "stale": false,
       "artifacts": [
         {
           "kind": "json",
-          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261214T1418/latest.json",
-          "bytes": 3182964,
+          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261214T2010/latest.json",
+          "bytes": 3171369,
           "name": "latest"
+        },
+        {
+          "kind": "json",
+          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261214T2010/stats.json",
+          "bytes": 6936800,
+          "name": "stats"
         },
         {
           "kind": "json",
@@ -186,15 +192,9 @@
           "name": "noaa"
         },
         {
-          "kind": "json",
-          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261207T1424/stats.json",
-          "bytes": 6936538,
-          "name": "stats"
-        },
-        {
           "kind": "parquet",
-          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261207T1424/stations.parquet",
-          "bytes": 6192603,
+          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261214T2010/stations.parquet",
+          "bytes": 6191949,
           "name": "stations"
         }
       ],
@@ -243,6 +243,7 @@
       "failures": 0,
       "sample": false,
       "versions": [
+        "20261214T2010",
         "20261214T1418",
         "20261214T1416",
         "20261214T0013",
@@ -641,8 +642,7 @@
         "20261014T1034",
         "20261014T0528",
         "20261014T0527",
-        "20261014T0035",
-        "20261014T0033"
+        "20261014T0035"
       ],
       "notes": []
     },
@@ -1125,7 +1125,7 @@
           }
         ]
       },
-      "failures": 4,
+      "failures": 5,
       "sample": false,
       "versions": [
         "20261109T1218",
