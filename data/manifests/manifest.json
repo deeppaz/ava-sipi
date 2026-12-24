@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T23:50:15Z",
+  "generatedAt": "2026-12-24T05:38:52Z",
   "layers": {
     "rivers": {
       "id": "rivers",
@@ -177,15 +177,15 @@
     },
     "gauges": {
       "id": "gauges",
-      "version": "20261223T2349",
-      "generatedAt": "2026-12-23T23:49:59Z",
-      "sourceUpdatedAt": "2026-12-24T00:00:00Z",
+      "version": "20261224T0538",
+      "generatedAt": "2026-12-24T05:38:36Z",
+      "sourceUpdatedAt": "2026-12-24T05:50:00Z",
       "stale": false,
       "artifacts": [
         {
           "kind": "json",
-          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261223T2349/latest.json",
-          "bytes": 3146327,
+          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261224T0538/latest.json",
+          "bytes": 3147655,
           "name": "latest"
         },
         {
@@ -252,6 +252,7 @@
       "failures": 0,
       "sample": false,
       "versions": [
+        "20261224T0538",
         "20261223T2349",
         "20261223T2348",
         "20261223T1923",
@@ -650,22 +651,21 @@
         "20261019T1707",
         "20261019T1021",
         "20261019T1020",
-        "20261019T0447",
-        "20261019T0444"
+        "20261019T0447"
       ],
       "notes": []
     },
     "events": {
       "id": "events",
-      "version": "20261223T2350",
-      "generatedAt": "2026-12-23T23:50:08Z",
-      "sourceUpdatedAt": "2026-12-23T23:35:02Z",
+      "version": "20261224T0538",
+      "generatedAt": "2026-12-24T05:38:44Z",
+      "sourceUpdatedAt": "2026-12-24T05:37:22Z",
       "stale": false,
       "artifacts": [
         {
           "kind": "geojson",
-          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/events/20261223T2350/current.geojson",
-          "bytes": 32320,
+          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/events/20261224T0538/current.geojson",
+          "bytes": 31797,
           "name": "current"
         }
       ],
@@ -676,7 +676,7 @@
       },
       "coverage": "global",
       "bbox": [
-        -168.8,
+        -165.7,
         -38.36,
         175.181,
         51.6798
@@ -684,6 +684,7 @@
       "failures": 0,
       "sample": false,
       "versions": [
+        "20261224T0538",
         "20261223T2350",
         "20261223T1923",
         "20261223T1243",
@@ -1082,8 +1083,7 @@
         "20260919T0106",
         "20260918T2251",
         "20260918T2043",
-        "20260918T1748",
-        "20260918T1418"
+        "20260918T1748"
       ],
       "notes": [
         "events.window30d"
