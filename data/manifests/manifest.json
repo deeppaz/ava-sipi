@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T17:39:23Z",
+  "generatedAt": "2026-12-25T22:15:12Z",
   "layers": {
     "rivers": {
       "id": "rivers",
@@ -179,21 +179,21 @@
     },
     "gauges": {
       "id": "gauges",
-      "version": "20261225T1739",
-      "generatedAt": "2026-12-25T17:39:09Z",
-      "sourceUpdatedAt": "2026-12-25T17:50:00Z",
+      "version": "20261225T2214",
+      "generatedAt": "2026-12-25T22:14:55Z",
+      "sourceUpdatedAt": "2026-12-25T22:25:00Z",
       "stale": false,
       "artifacts": [
         {
           "kind": "json",
-          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261225T1739/latest.json",
-          "bytes": 3147073,
+          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261225T2214/latest.json",
+          "bytes": 3148456,
           "name": "latest"
         },
         {
           "kind": "json",
           "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/latest/noaa.json",
-          "bytes": 3057315,
+          "bytes": 3056226,
           "name": "noaa"
         },
         {
@@ -254,6 +254,8 @@
       "failures": 0,
       "sample": false,
       "versions": [
+        "20261225T2214",
+        "20261225T2212",
         "20261225T1739",
         "20261225T1738",
         "20261225T1102",
@@ -651,22 +653,20 @@
         "20261020T1021",
         "20261020T1019",
         "20261020T0524",
-        "20261020T0523",
-        "20261020T0042",
-        "20261020T0041"
+        "20261020T0523"
       ],
       "notes": []
     },
     "events": {
       "id": "events",
-      "version": "20261225T1739",
-      "generatedAt": "2026-12-25T17:39:16Z",
+      "version": "20261225T2215",
+      "generatedAt": "2026-12-25T22:15:01Z",
       "sourceUpdatedAt": "2026-12-25T11:41:38Z",
       "stale": false,
       "artifacts": [
         {
           "kind": "geojson",
-          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/events/20261225T1739/current.geojson",
+          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/events/20261225T2215/current.geojson",
           "bytes": 30898,
           "name": "current"
         }
@@ -686,6 +686,7 @@
       "failures": 0,
       "sample": false,
       "versions": [
+        "20261225T2215",
         "20261225T1739",
         "20261225T1102",
         "20261225T0329",
@@ -1084,8 +1085,7 @@
         "20260919T2336",
         "20260919T2139",
         "20260919T1922",
-        "20260919T1713",
-        "20260919T1403"
+        "20260919T1713"
       ],
       "notes": [
         "events.window30d"
