@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T11:46:04Z",
+  "generatedAt": "2026-12-29T18:07:35Z",
   "layers": {
     "rivers": {
       "id": "rivers",
@@ -183,15 +183,15 @@
     },
     "gauges": {
       "id": "gauges",
-      "version": "20261229T1008",
-      "generatedAt": "2026-12-29T10:08:59Z",
-      "sourceUpdatedAt": "2026-12-29T10:20:00Z",
+      "version": "20261229T1807",
+      "generatedAt": "2026-12-29T18:07:19Z",
+      "sourceUpdatedAt": "2026-12-29T18:15:00Z",
       "stale": false,
       "artifacts": [
         {
           "kind": "json",
-          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261229T1008/latest.json",
-          "bytes": 3144304,
+          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261229T1807/latest.json",
+          "bytes": 3142235,
           "name": "latest"
         },
         {
@@ -258,6 +258,7 @@
       "failures": 0,
       "sample": false,
       "versions": [
+        "20261229T1807",
         "20261229T1008",
         "20261229T0233",
         "20261228T1914",
@@ -656,22 +657,21 @@
         "20261023T0950",
         "20261023T0455",
         "20261023T0454",
-        "20261022T2129",
-        "20261022T2128"
+        "20261022T2129"
       ],
       "notes": []
     },
     "events": {
       "id": "events",
-      "version": "20261229T1009",
-      "generatedAt": "2026-12-29T10:09:07Z",
-      "sourceUpdatedAt": "2026-12-29T09:37:34Z",
+      "version": "20261229T1807",
+      "generatedAt": "2026-12-29T18:07:28Z",
+      "sourceUpdatedAt": "2026-12-29T15:37:45Z",
       "stale": false,
       "artifacts": [
         {
           "kind": "geojson",
-          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/events/20261229T1009/current.geojson",
-          "bytes": 33398,
+          "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/events/20261229T1807/current.geojson",
+          "bytes": 33394,
           "name": "current"
         }
       ],
@@ -690,6 +690,7 @@
       "failures": 0,
       "sample": false,
       "versions": [
+        "20261229T1807",
         "20261229T1009",
         "20261229T0233",
         "20261228T1914",
@@ -1088,8 +1089,7 @@
         "20260922T0649",
         "20260922T0134",
         "20260921T2251",
-        "20260921T1941",
-        "20260921T1420"
+        "20260921T1941"
       ],
       "notes": [
         "events.window30d"
