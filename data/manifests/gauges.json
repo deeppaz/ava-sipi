@@ -1,20 +1,20 @@
 {
   "id": "gauges",
-  "version": "20261231T0631",
-  "generatedAt": "2026-12-31T06:31:49Z",
-  "sourceUpdatedAt": "2026-12-31T06:40:00Z",
+  "version": "20261231T1451",
+  "generatedAt": "2026-12-31T14:51:54Z",
+  "sourceUpdatedAt": "2026-12-31T15:00:00Z",
   "stale": false,
   "artifacts": [
     {
       "kind": "json",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261231T0631/latest.json",
-      "bytes": 3143406,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/20261231T1451/latest.json",
+      "bytes": 3143445,
       "name": "latest"
     },
     {
       "kind": "json",
       "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/gauges/latest/noaa.json",
-      "bytes": 3054645,
+      "bytes": 3053936,
       "name": "noaa"
     },
     {
@@ -75,6 +75,7 @@
   "failures": 0,
   "sample": false,
   "versions": [
+    "20261231T1451",
     "20261231T0631",
     "20261231T0010",
     "20261231T0009",
@@ -473,8 +474,7 @@
     "20261024T0936",
     "20261024T0934",
     "20261024T0507",
-    "20261024T0033",
-    "20261024T0032"
+    "20261024T0033"
   ],
   "notes": []
 }
