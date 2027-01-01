@@ -1,1580 +1,1586 @@
 {
   "id": "groundwater",
-  "version": "20261201T2327",
-  "generatedAt": "2026-12-01T23:27:31Z",
-  "sourceUpdatedAt": "2026-09-01T00:00:00Z",
+  "version": "20270101T1325",
+  "generatedAt": "2027-01-01T13:25:19Z",
+  "sourceUpdatedAt": "2026-10-01T00:00:00Z",
   "stale": false,
   "artifacts": [
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200204.pmtiles",
-      "bytes": 2143589,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200204.pmtiles",
+      "bytes": 2145988,
       "name": "tws-2002-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200205.pmtiles",
-      "bytes": 2171464,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200205.pmtiles",
+      "bytes": 2172027,
       "name": "tws-2002-05"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200208.pmtiles",
-      "bytes": 2423286,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200208.pmtiles",
+      "bytes": 2423308,
       "name": "tws-2002-08"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200209.pmtiles",
-      "bytes": 2459008,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200209.pmtiles",
+      "bytes": 2459950,
       "name": "tws-2002-09"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200210.pmtiles",
-      "bytes": 2475038,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200210.pmtiles",
+      "bytes": 2473796,
       "name": "tws-2002-10"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200211.pmtiles",
-      "bytes": 2323345,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200211.pmtiles",
+      "bytes": 2323551,
       "name": "tws-2002-11"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200212.pmtiles",
-      "bytes": 2319841,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200212.pmtiles",
+      "bytes": 2319203,
       "name": "tws-2002-12"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200301.pmtiles",
-      "bytes": 2211869,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200301.pmtiles",
+      "bytes": 2212334,
       "name": "tws-2003-01"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200302.pmtiles",
-      "bytes": 2150368,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200302.pmtiles",
+      "bytes": 2149960,
       "name": "tws-2003-02"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200303.pmtiles",
-      "bytes": 2184833,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200303.pmtiles",
+      "bytes": 2186175,
       "name": "tws-2003-03"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200304.pmtiles",
-      "bytes": 2172803,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200304.pmtiles",
+      "bytes": 2172919,
       "name": "tws-2003-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200305.pmtiles",
-      "bytes": 2211359,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200305.pmtiles",
+      "bytes": 2211397,
       "name": "tws-2003-05"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200307.pmtiles",
-      "bytes": 2351836,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200307.pmtiles",
+      "bytes": 2352556,
       "name": "tws-2003-07"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200308.pmtiles",
-      "bytes": 2534953,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200308.pmtiles",
+      "bytes": 2534064,
       "name": "tws-2003-08"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200309.pmtiles",
-      "bytes": 2554948,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200309.pmtiles",
+      "bytes": 2554341,
       "name": "tws-2003-09"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200310.pmtiles",
-      "bytes": 2584083,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200310.pmtiles",
+      "bytes": 2584681,
       "name": "tws-2003-10"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200311.pmtiles",
-      "bytes": 2379433,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200311.pmtiles",
+      "bytes": 2380422,
       "name": "tws-2003-11"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200312.pmtiles",
-      "bytes": 2108217,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200312.pmtiles",
+      "bytes": 2107174,
       "name": "tws-2003-12"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200401.pmtiles",
-      "bytes": 2037967,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200401.pmtiles",
+      "bytes": 2037894,
       "name": "tws-2004-01"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200402.pmtiles",
-      "bytes": 2011284,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200402.pmtiles",
+      "bytes": 2011605,
       "name": "tws-2004-02"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200403.pmtiles",
-      "bytes": 2060150,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200403.pmtiles",
+      "bytes": 2059161,
       "name": "tws-2004-03"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200404.pmtiles",
-      "bytes": 2090187,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200404.pmtiles",
+      "bytes": 2089137,
       "name": "tws-2004-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200405.pmtiles",
-      "bytes": 2050888,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200405.pmtiles",
+      "bytes": 2050443,
       "name": "tws-2004-05"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200406.pmtiles",
-      "bytes": 2029442,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200406.pmtiles",
+      "bytes": 2029626,
       "name": "tws-2004-06"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200407.pmtiles",
-      "bytes": 2158441,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200407.pmtiles",
+      "bytes": 2159827,
       "name": "tws-2004-07"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200408.pmtiles",
-      "bytes": 2354402,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200408.pmtiles",
+      "bytes": 2354996,
       "name": "tws-2004-08"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200409.pmtiles",
-      "bytes": 2384510,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200409.pmtiles",
+      "bytes": 2383449,
       "name": "tws-2004-09"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200410.pmtiles",
-      "bytes": 2426167,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200410.pmtiles",
+      "bytes": 2423361,
       "name": "tws-2004-10"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200411.pmtiles",
-      "bytes": 2010811,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200411.pmtiles",
+      "bytes": 2010617,
       "name": "tws-2004-11"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200412.pmtiles",
-      "bytes": 1868364,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200412.pmtiles",
+      "bytes": 1867458,
       "name": "tws-2004-12"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200501.pmtiles",
-      "bytes": 1926551,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200501.pmtiles",
+      "bytes": 1921301,
       "name": "tws-2005-01"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200502.pmtiles",
-      "bytes": 2042087,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200502.pmtiles",
+      "bytes": 2043072,
       "name": "tws-2005-02"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200503.pmtiles",
-      "bytes": 2086975,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200503.pmtiles",
+      "bytes": 2085347,
       "name": "tws-2005-03"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200504.pmtiles",
-      "bytes": 2083035,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200504.pmtiles",
+      "bytes": 2086799,
       "name": "tws-2005-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200505.pmtiles",
-      "bytes": 2080630,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200505.pmtiles",
+      "bytes": 2079891,
       "name": "tws-2005-05"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200506.pmtiles",
-      "bytes": 1991423,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200506.pmtiles",
+      "bytes": 1992003,
       "name": "tws-2005-06"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200507.pmtiles",
-      "bytes": 2152878,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200507.pmtiles",
+      "bytes": 2152136,
       "name": "tws-2005-07"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200508.pmtiles",
-      "bytes": 2270165,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200508.pmtiles",
+      "bytes": 2271622,
       "name": "tws-2005-08"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200509.pmtiles",
-      "bytes": 2325819,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200509.pmtiles",
+      "bytes": 2326468,
       "name": "tws-2005-09"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200510.pmtiles",
-      "bytes": 2266307,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200510.pmtiles",
+      "bytes": 2267016,
       "name": "tws-2005-10"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200511.pmtiles",
-      "bytes": 2086572,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200511.pmtiles",
+      "bytes": 2085357,
       "name": "tws-2005-11"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200512.pmtiles",
-      "bytes": 1814052,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200512.pmtiles",
+      "bytes": 1816650,
       "name": "tws-2005-12"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200601.pmtiles",
-      "bytes": 1873293,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200601.pmtiles",
+      "bytes": 1873415,
       "name": "tws-2006-01"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200602.pmtiles",
-      "bytes": 1892983,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200602.pmtiles",
+      "bytes": 1895478,
       "name": "tws-2006-02"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200603.pmtiles",
-      "bytes": 1993965,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200603.pmtiles",
+      "bytes": 1994202,
       "name": "tws-2006-03"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200604.pmtiles",
-      "bytes": 2010754,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200604.pmtiles",
+      "bytes": 2012424,
       "name": "tws-2006-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200605.pmtiles",
-      "bytes": 2002319,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200605.pmtiles",
+      "bytes": 2000899,
       "name": "tws-2006-05"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200606.pmtiles",
-      "bytes": 1996575,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200606.pmtiles",
+      "bytes": 1996540,
       "name": "tws-2006-06"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200607.pmtiles",
-      "bytes": 2232102,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200607.pmtiles",
+      "bytes": 2233943,
       "name": "tws-2006-07"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200608.pmtiles",
-      "bytes": 2350161,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200608.pmtiles",
+      "bytes": 2348130,
       "name": "tws-2006-08"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200609.pmtiles",
-      "bytes": 2403069,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200609.pmtiles",
+      "bytes": 2401313,
       "name": "tws-2006-09"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200610.pmtiles",
-      "bytes": 2439560,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200610.pmtiles",
+      "bytes": 2445007,
       "name": "tws-2006-10"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200611.pmtiles",
-      "bytes": 2261582,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200611.pmtiles",
+      "bytes": 2259909,
       "name": "tws-2006-11"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200612.pmtiles",
-      "bytes": 1925948,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200612.pmtiles",
+      "bytes": 1925254,
       "name": "tws-2006-12"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200701.pmtiles",
-      "bytes": 1837953,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200701.pmtiles",
+      "bytes": 1838963,
       "name": "tws-2007-01"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200702.pmtiles",
-      "bytes": 1954074,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200702.pmtiles",
+      "bytes": 1953809,
       "name": "tws-2007-02"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200703.pmtiles",
-      "bytes": 1965793,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200703.pmtiles",
+      "bytes": 1965032,
       "name": "tws-2007-03"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200704.pmtiles",
-      "bytes": 2025530,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200704.pmtiles",
+      "bytes": 2019718,
       "name": "tws-2007-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200705.pmtiles",
-      "bytes": 2056456,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200705.pmtiles",
+      "bytes": 2057542,
       "name": "tws-2007-05"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200706.pmtiles",
-      "bytes": 2043375,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200706.pmtiles",
+      "bytes": 2042368,
       "name": "tws-2007-06"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200707.pmtiles",
-      "bytes": 2243764,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200707.pmtiles",
+      "bytes": 2242151,
       "name": "tws-2007-07"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200708.pmtiles",
-      "bytes": 2345912,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200708.pmtiles",
+      "bytes": 2343531,
       "name": "tws-2007-08"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200709.pmtiles",
-      "bytes": 2449915,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200709.pmtiles",
+      "bytes": 2442789,
       "name": "tws-2007-09"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200710.pmtiles",
-      "bytes": 2503795,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200710.pmtiles",
+      "bytes": 2503860,
       "name": "tws-2007-10"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200711.pmtiles",
-      "bytes": 2350496,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200711.pmtiles",
+      "bytes": 2352883,
       "name": "tws-2007-11"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200712.pmtiles",
-      "bytes": 2101643,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200712.pmtiles",
+      "bytes": 2103293,
       "name": "tws-2007-12"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200801.pmtiles",
-      "bytes": 1986821,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200801.pmtiles",
+      "bytes": 1986774,
       "name": "tws-2008-01"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200802.pmtiles",
-      "bytes": 2051151,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200802.pmtiles",
+      "bytes": 2051892,
       "name": "tws-2008-02"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200803.pmtiles",
-      "bytes": 2103559,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200803.pmtiles",
+      "bytes": 2105044,
       "name": "tws-2008-03"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200804.pmtiles",
-      "bytes": 2105915,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200804.pmtiles",
+      "bytes": 2106764,
       "name": "tws-2008-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200805.pmtiles",
-      "bytes": 2119943,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200805.pmtiles",
+      "bytes": 2117176,
       "name": "tws-2008-05"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200806.pmtiles",
-      "bytes": 2200267,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200806.pmtiles",
+      "bytes": 2198206,
       "name": "tws-2008-06"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200807.pmtiles",
-      "bytes": 2340444,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200807.pmtiles",
+      "bytes": 2339652,
       "name": "tws-2008-07"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200808.pmtiles",
-      "bytes": 2536993,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200808.pmtiles",
+      "bytes": 2538011,
       "name": "tws-2008-08"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200809.pmtiles",
-      "bytes": 2630513,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200809.pmtiles",
+      "bytes": 2629865,
       "name": "tws-2008-09"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200810.pmtiles",
-      "bytes": 2581353,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200810.pmtiles",
+      "bytes": 2581230,
       "name": "tws-2008-10"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200811.pmtiles",
-      "bytes": 2439354,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200811.pmtiles",
+      "bytes": 2440294,
       "name": "tws-2008-11"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200812.pmtiles",
-      "bytes": 2217158,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200812.pmtiles",
+      "bytes": 2216394,
       "name": "tws-2008-12"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200901.pmtiles",
-      "bytes": 2128945,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200901.pmtiles",
+      "bytes": 2127718,
       "name": "tws-2009-01"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200902.pmtiles",
-      "bytes": 2082466,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200902.pmtiles",
+      "bytes": 2079619,
       "name": "tws-2009-02"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200903.pmtiles",
-      "bytes": 2110477,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200903.pmtiles",
+      "bytes": 2110944,
       "name": "tws-2009-03"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200904.pmtiles",
-      "bytes": 2154304,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200904.pmtiles",
+      "bytes": 2154937,
       "name": "tws-2009-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200905.pmtiles",
-      "bytes": 2205410,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200905.pmtiles",
+      "bytes": 2204081,
       "name": "tws-2009-05"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200906.pmtiles",
-      "bytes": 2224188,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200906.pmtiles",
+      "bytes": 2224185,
       "name": "tws-2009-06"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200907.pmtiles",
-      "bytes": 2389891,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200907.pmtiles",
+      "bytes": 2385533,
       "name": "tws-2009-07"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200908.pmtiles",
-      "bytes": 2546993,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200908.pmtiles",
+      "bytes": 2547968,
       "name": "tws-2009-08"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200909.pmtiles",
-      "bytes": 2599206,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200909.pmtiles",
+      "bytes": 2602134,
       "name": "tws-2009-09"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200910.pmtiles",
-      "bytes": 2606108,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200910.pmtiles",
+      "bytes": 2604564,
       "name": "tws-2009-10"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200911.pmtiles",
-      "bytes": 2512516,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200911.pmtiles",
+      "bytes": 2512358,
       "name": "tws-2009-11"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_200912.pmtiles",
-      "bytes": 2295318,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_200912.pmtiles",
+      "bytes": 2296255,
       "name": "tws-2009-12"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201001.pmtiles",
-      "bytes": 2209465,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201001.pmtiles",
+      "bytes": 2209937,
       "name": "tws-2010-01"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201002.pmtiles",
-      "bytes": 2187147,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201002.pmtiles",
+      "bytes": 2188126,
       "name": "tws-2010-02"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201003.pmtiles",
-      "bytes": 2159324,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201003.pmtiles",
+      "bytes": 2160106,
       "name": "tws-2010-03"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201004.pmtiles",
-      "bytes": 2116640,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201004.pmtiles",
+      "bytes": 2118552,
       "name": "tws-2010-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201005.pmtiles",
-      "bytes": 2111300,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201005.pmtiles",
+      "bytes": 2111366,
       "name": "tws-2010-05"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201006.pmtiles",
-      "bytes": 2252711,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201006.pmtiles",
+      "bytes": 2252111,
       "name": "tws-2010-06"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201007.pmtiles",
-      "bytes": 2478452,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201007.pmtiles",
+      "bytes": 2478772,
       "name": "tws-2010-07"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201008.pmtiles",
-      "bytes": 2622599,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201008.pmtiles",
+      "bytes": 2623601,
       "name": "tws-2010-08"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201009.pmtiles",
-      "bytes": 2647979,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201009.pmtiles",
+      "bytes": 2647514,
       "name": "tws-2010-09"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201010.pmtiles",
-      "bytes": 2624787,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201010.pmtiles",
+      "bytes": 2624649,
       "name": "tws-2010-10"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201011.pmtiles",
-      "bytes": 2478118,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201011.pmtiles",
+      "bytes": 2477712,
       "name": "tws-2010-11"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201012.pmtiles",
-      "bytes": 2330559,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201012.pmtiles",
+      "bytes": 2334096,
       "name": "tws-2010-12"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201102.pmtiles",
-      "bytes": 2196607,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201102.pmtiles",
+      "bytes": 2195767,
       "name": "tws-2011-02"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201103.pmtiles",
-      "bytes": 2210321,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201103.pmtiles",
+      "bytes": 2210462,
       "name": "tws-2011-03"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201104.pmtiles",
-      "bytes": 2218442,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201104.pmtiles",
+      "bytes": 2219730,
       "name": "tws-2011-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201105.pmtiles",
-      "bytes": 2243051,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201105.pmtiles",
+      "bytes": 2240406,
       "name": "tws-2011-05"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201107.pmtiles",
-      "bytes": 2618487,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201107.pmtiles",
+      "bytes": 2618083,
       "name": "tws-2011-07"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201108.pmtiles",
-      "bytes": 2628963,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201108.pmtiles",
+      "bytes": 2628469,
       "name": "tws-2011-08"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201109.pmtiles",
-      "bytes": 2641155,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201109.pmtiles",
+      "bytes": 2642537,
       "name": "tws-2011-09"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201110.pmtiles",
-      "bytes": 2719494,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201110.pmtiles",
+      "bytes": 2718192,
       "name": "tws-2011-10"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201111.pmtiles",
-      "bytes": 2665953,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201111.pmtiles",
+      "bytes": 2669292,
       "name": "tws-2011-11"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201201.pmtiles",
-      "bytes": 2302793,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201201.pmtiles",
+      "bytes": 2302629,
       "name": "tws-2012-01"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201201.pmtiles",
-      "bytes": 2364175,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201201.pmtiles",
+      "bytes": 2363810,
       "name": "tws-2012-01"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201202.pmtiles",
-      "bytes": 2289518,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201202.pmtiles",
+      "bytes": 2294972,
       "name": "tws-2012-02"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201203.pmtiles",
-      "bytes": 2281612,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201203.pmtiles",
+      "bytes": 2284103,
       "name": "tws-2012-03"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201204.pmtiles",
-      "bytes": 2288292,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201204.pmtiles",
+      "bytes": 2287527,
       "name": "tws-2012-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201206.pmtiles",
-      "bytes": 2468087,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201206.pmtiles",
+      "bytes": 2463543,
       "name": "tws-2012-06"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201207.pmtiles",
-      "bytes": 2679182,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201207.pmtiles",
+      "bytes": 2679890,
       "name": "tws-2012-07"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201208.pmtiles",
-      "bytes": 2709864,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201208.pmtiles",
+      "bytes": 2709025,
       "name": "tws-2012-08"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201209.pmtiles",
-      "bytes": 2685350,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201209.pmtiles",
+      "bytes": 2686809,
       "name": "tws-2012-09"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201211.pmtiles",
-      "bytes": 2563724,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201211.pmtiles",
+      "bytes": 2564582,
       "name": "tws-2012-11"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201212.pmtiles",
-      "bytes": 2559849,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201212.pmtiles",
+      "bytes": 2561313,
       "name": "tws-2012-12"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201301.pmtiles",
-      "bytes": 2444100,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201301.pmtiles",
+      "bytes": 2445350,
       "name": "tws-2013-01"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201302.pmtiles",
-      "bytes": 2413125,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201302.pmtiles",
+      "bytes": 2413935,
       "name": "tws-2013-02"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201304.pmtiles",
-      "bytes": 2296310,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201304.pmtiles",
+      "bytes": 2298776,
       "name": "tws-2013-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201305.pmtiles",
-      "bytes": 2232811,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201305.pmtiles",
+      "bytes": 2233849,
       "name": "tws-2013-05"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201306.pmtiles",
-      "bytes": 2329536,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201306.pmtiles",
+      "bytes": 2330136,
       "name": "tws-2013-06"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201307.pmtiles",
-      "bytes": 2624969,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201307.pmtiles",
+      "bytes": 2625435,
       "name": "tws-2013-07"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201310.pmtiles",
-      "bytes": 2652402,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201310.pmtiles",
+      "bytes": 2654493,
       "name": "tws-2013-10"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201311.pmtiles",
-      "bytes": 2501658,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201311.pmtiles",
+      "bytes": 2502217,
       "name": "tws-2013-11"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201312.pmtiles",
-      "bytes": 2389785,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201312.pmtiles",
+      "bytes": 2390365,
       "name": "tws-2013-12"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201401.pmtiles",
-      "bytes": 2309921,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201401.pmtiles",
+      "bytes": 2310432,
       "name": "tws-2014-01"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201403.pmtiles",
-      "bytes": 2326648,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201403.pmtiles",
+      "bytes": 2327005,
       "name": "tws-2014-03"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201404.pmtiles",
-      "bytes": 2367950,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201404.pmtiles",
+      "bytes": 2369185,
       "name": "tws-2014-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201405.pmtiles",
-      "bytes": 2320806,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201405.pmtiles",
+      "bytes": 2322487,
       "name": "tws-2014-05"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201406.pmtiles",
-      "bytes": 2389785,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201406.pmtiles",
+      "bytes": 2390288,
       "name": "tws-2014-06"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201408.pmtiles",
-      "bytes": 2679141,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201408.pmtiles",
+      "bytes": 2679613,
       "name": "tws-2014-08"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201409.pmtiles",
-      "bytes": 2725843,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201409.pmtiles",
+      "bytes": 2725292,
       "name": "tws-2014-09"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201410.pmtiles",
-      "bytes": 2676813,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201410.pmtiles",
+      "bytes": 2677847,
       "name": "tws-2014-10"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201411.pmtiles",
-      "bytes": 2555869,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201411.pmtiles",
+      "bytes": 2555048,
       "name": "tws-2014-11"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201501.pmtiles",
-      "bytes": 2367608,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201501.pmtiles",
+      "bytes": 2367412,
       "name": "tws-2015-01"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201502.pmtiles",
-      "bytes": 2352634,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201502.pmtiles",
+      "bytes": 2351818,
       "name": "tws-2015-02"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201503.pmtiles",
-      "bytes": 2364949,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201503.pmtiles",
+      "bytes": 2363580,
       "name": "tws-2015-03"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201504.pmtiles",
-      "bytes": 2361442,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201504.pmtiles",
+      "bytes": 2361540,
       "name": "tws-2015-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201504.pmtiles",
-      "bytes": 2373272,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201504.pmtiles",
+      "bytes": 2371345,
       "name": "tws-2015-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201507.pmtiles",
-      "bytes": 2647798,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201507.pmtiles",
+      "bytes": 2649945,
       "name": "tws-2015-07"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201508.pmtiles",
-      "bytes": 2673002,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201508.pmtiles",
+      "bytes": 2676259,
       "name": "tws-2015-08"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201509.pmtiles",
-      "bytes": 2686576,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201509.pmtiles",
+      "bytes": 2685772,
       "name": "tws-2015-09"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201512.pmtiles",
-      "bytes": 2514816,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201512.pmtiles",
+      "bytes": 2514052,
       "name": "tws-2015-12"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201601.pmtiles",
-      "bytes": 2475155,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201601.pmtiles",
+      "bytes": 2474982,
       "name": "tws-2016-01"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201602.pmtiles",
-      "bytes": 2404396,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201602.pmtiles",
+      "bytes": 2403655,
       "name": "tws-2016-02"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201603.pmtiles",
-      "bytes": 2359605,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201603.pmtiles",
+      "bytes": 2360725,
       "name": "tws-2016-03"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201605.pmtiles",
-      "bytes": 2337124,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201605.pmtiles",
+      "bytes": 2335401,
       "name": "tws-2016-05"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201606.pmtiles",
-      "bytes": 2438833,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201606.pmtiles",
+      "bytes": 2437683,
       "name": "tws-2016-06"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201607.pmtiles",
-      "bytes": 2609641,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201607.pmtiles",
+      "bytes": 2609280,
       "name": "tws-2016-07"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201608.pmtiles",
-      "bytes": 2633496,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201608.pmtiles",
+      "bytes": 2633319,
       "name": "tws-2016-08"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201611.pmtiles",
-      "bytes": 2583056,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201611.pmtiles",
+      "bytes": 2580677,
       "name": "tws-2016-11"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201612.pmtiles",
-      "bytes": 2535151,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201612.pmtiles",
+      "bytes": 2534737,
       "name": "tws-2016-12"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201701.pmtiles",
-      "bytes": 2453497,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201701.pmtiles",
+      "bytes": 2452190,
       "name": "tws-2017-01"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201703.pmtiles",
-      "bytes": 2385969,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201703.pmtiles",
+      "bytes": 2386155,
       "name": "tws-2017-03"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201704.pmtiles",
-      "bytes": 2420539,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201704.pmtiles",
+      "bytes": 2420070,
       "name": "tws-2017-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201705.pmtiles",
-      "bytes": 2429708,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201705.pmtiles",
+      "bytes": 2431479,
       "name": "tws-2017-05"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201706.pmtiles",
-      "bytes": 2442092,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201706.pmtiles",
+      "bytes": 2440525,
       "name": "tws-2017-06"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201806.pmtiles",
-      "bytes": 2486397,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201806.pmtiles",
+      "bytes": 2486141,
       "name": "tws-2018-06"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201807.pmtiles",
-      "bytes": 2623333,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201807.pmtiles",
+      "bytes": 2623771,
       "name": "tws-2018-07"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201810.pmtiles",
-      "bytes": 2581206,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201810.pmtiles",
+      "bytes": 2581578,
       "name": "tws-2018-10"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201811.pmtiles",
-      "bytes": 2589793,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201811.pmtiles",
+      "bytes": 2590685,
       "name": "tws-2018-11"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201812.pmtiles",
-      "bytes": 2560190,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201812.pmtiles",
+      "bytes": 2560025,
       "name": "tws-2018-12"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201901.pmtiles",
-      "bytes": 2495843,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201901.pmtiles",
+      "bytes": 2494928,
       "name": "tws-2019-01"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201902.pmtiles",
-      "bytes": 2451732,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201902.pmtiles",
+      "bytes": 2452598,
       "name": "tws-2019-02"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201903.pmtiles",
-      "bytes": 2445482,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201903.pmtiles",
+      "bytes": 2445884,
       "name": "tws-2019-03"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201904.pmtiles",
-      "bytes": 2422683,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201904.pmtiles",
+      "bytes": 2423443,
       "name": "tws-2019-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201905.pmtiles",
-      "bytes": 2407568,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201905.pmtiles",
+      "bytes": 2407297,
       "name": "tws-2019-05"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201906.pmtiles",
-      "bytes": 2501871,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201906.pmtiles",
+      "bytes": 2502264,
       "name": "tws-2019-06"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201907.pmtiles",
-      "bytes": 2707117,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201907.pmtiles",
+      "bytes": 2707016,
       "name": "tws-2019-07"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201908.pmtiles",
-      "bytes": 2704912,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201908.pmtiles",
+      "bytes": 2705759,
       "name": "tws-2019-08"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201909.pmtiles",
-      "bytes": 2700030,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201909.pmtiles",
+      "bytes": 2699362,
       "name": "tws-2019-09"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201910.pmtiles",
-      "bytes": 2658648,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201910.pmtiles",
+      "bytes": 2659351,
       "name": "tws-2019-10"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201911.pmtiles",
-      "bytes": 2558063,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201911.pmtiles",
+      "bytes": 2557207,
       "name": "tws-2019-11"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_201912.pmtiles",
-      "bytes": 2516447,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_201912.pmtiles",
+      "bytes": 2515807,
       "name": "tws-2019-12"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202001.pmtiles",
-      "bytes": 2509592,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202001.pmtiles",
+      "bytes": 2509812,
       "name": "tws-2020-01"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202002.pmtiles",
-      "bytes": 2463275,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202002.pmtiles",
+      "bytes": 2462606,
       "name": "tws-2020-02"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202003.pmtiles",
-      "bytes": 2408962,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202003.pmtiles",
+      "bytes": 2409730,
       "name": "tws-2020-03"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202004.pmtiles",
-      "bytes": 2426181,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202004.pmtiles",
+      "bytes": 2425236,
       "name": "tws-2020-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202005.pmtiles",
-      "bytes": 2427276,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202005.pmtiles",
+      "bytes": 2427448,
       "name": "tws-2020-05"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202006.pmtiles",
-      "bytes": 2536649,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202006.pmtiles",
+      "bytes": 2536384,
       "name": "tws-2020-06"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202007.pmtiles",
-      "bytes": 2690969,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202007.pmtiles",
+      "bytes": 2692042,
       "name": "tws-2020-07"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202008.pmtiles",
-      "bytes": 2696241,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202008.pmtiles",
+      "bytes": 2695265,
       "name": "tws-2020-08"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202009.pmtiles",
-      "bytes": 2624366,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202009.pmtiles",
+      "bytes": 2623973,
       "name": "tws-2020-09"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202010.pmtiles",
-      "bytes": 2609753,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202010.pmtiles",
+      "bytes": 2608376,
       "name": "tws-2020-10"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202011.pmtiles",
-      "bytes": 2584917,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202011.pmtiles",
+      "bytes": 2584902,
       "name": "tws-2020-11"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202012.pmtiles",
-      "bytes": 2564770,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202012.pmtiles",
+      "bytes": 2565473,
       "name": "tws-2020-12"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202101.pmtiles",
-      "bytes": 2490656,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202101.pmtiles",
+      "bytes": 2490251,
       "name": "tws-2021-01"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202102.pmtiles",
-      "bytes": 2502916,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202102.pmtiles",
+      "bytes": 2502772,
       "name": "tws-2021-02"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202103.pmtiles",
-      "bytes": 2412834,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202103.pmtiles",
+      "bytes": 2412087,
       "name": "tws-2021-03"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202104.pmtiles",
-      "bytes": 2415313,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202104.pmtiles",
+      "bytes": 2415520,
       "name": "tws-2021-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202105.pmtiles",
-      "bytes": 2392383,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202105.pmtiles",
+      "bytes": 2393466,
       "name": "tws-2021-05"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202106.pmtiles",
-      "bytes": 2549072,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202106.pmtiles",
+      "bytes": 2549742,
       "name": "tws-2021-06"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202107.pmtiles",
-      "bytes": 2653284,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202107.pmtiles",
+      "bytes": 2652944,
       "name": "tws-2021-07"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202108.pmtiles",
-      "bytes": 2637838,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202108.pmtiles",
+      "bytes": 2637022,
       "name": "tws-2021-08"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202109.pmtiles",
-      "bytes": 2610734,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202109.pmtiles",
+      "bytes": 2611516,
       "name": "tws-2021-09"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202110.pmtiles",
-      "bytes": 2610070,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202110.pmtiles",
+      "bytes": 2610658,
       "name": "tws-2021-10"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202111.pmtiles",
-      "bytes": 2600108,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202111.pmtiles",
+      "bytes": 2598939,
       "name": "tws-2021-11"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202112.pmtiles",
-      "bytes": 2591508,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202112.pmtiles",
+      "bytes": 2591667,
       "name": "tws-2021-12"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202201.pmtiles",
-      "bytes": 2578558,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202201.pmtiles",
+      "bytes": 2579878,
       "name": "tws-2022-01"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202202.pmtiles",
-      "bytes": 2564003,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202202.pmtiles",
+      "bytes": 2564388,
       "name": "tws-2022-02"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202203.pmtiles",
-      "bytes": 2520980,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202203.pmtiles",
+      "bytes": 2521948,
       "name": "tws-2022-03"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202204.pmtiles",
-      "bytes": 2503817,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202204.pmtiles",
+      "bytes": 2503493,
       "name": "tws-2022-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202205.pmtiles",
-      "bytes": 2514104,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202205.pmtiles",
+      "bytes": 2513961,
       "name": "tws-2022-05"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202206.pmtiles",
-      "bytes": 2585686,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202206.pmtiles",
+      "bytes": 2584514,
       "name": "tws-2022-06"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202207.pmtiles",
-      "bytes": 2655142,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202207.pmtiles",
+      "bytes": 2654142,
       "name": "tws-2022-07"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202208.pmtiles",
-      "bytes": 2620284,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202208.pmtiles",
+      "bytes": 2619685,
       "name": "tws-2022-08"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202209.pmtiles",
-      "bytes": 2609580,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202209.pmtiles",
+      "bytes": 2609177,
       "name": "tws-2022-09"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202210.pmtiles",
-      "bytes": 2586821,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202210.pmtiles",
+      "bytes": 2586789,
       "name": "tws-2022-10"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202211.pmtiles",
-      "bytes": 2613006,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202211.pmtiles",
+      "bytes": 2612740,
       "name": "tws-2022-11"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202212.pmtiles",
-      "bytes": 2626680,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202212.pmtiles",
+      "bytes": 2627014,
       "name": "tws-2022-12"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202301.pmtiles",
-      "bytes": 2567213,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202301.pmtiles",
+      "bytes": 2567289,
       "name": "tws-2023-01"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202302.pmtiles",
-      "bytes": 2509970,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202302.pmtiles",
+      "bytes": 2510761,
       "name": "tws-2023-02"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202303.pmtiles",
-      "bytes": 2471614,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202303.pmtiles",
+      "bytes": 2470410,
       "name": "tws-2023-03"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202304.pmtiles",
-      "bytes": 2429302,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202304.pmtiles",
+      "bytes": 2428533,
       "name": "tws-2023-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202305.pmtiles",
-      "bytes": 2440510,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202305.pmtiles",
+      "bytes": 2441456,
       "name": "tws-2023-05"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202306.pmtiles",
-      "bytes": 2572977,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202306.pmtiles",
+      "bytes": 2571836,
       "name": "tws-2023-06"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202307.pmtiles",
-      "bytes": 2703885,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202307.pmtiles",
+      "bytes": 2704290,
       "name": "tws-2023-07"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202308.pmtiles",
-      "bytes": 2645580,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202308.pmtiles",
+      "bytes": 2646439,
       "name": "tws-2023-08"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202309.pmtiles",
-      "bytes": 2607061,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202309.pmtiles",
+      "bytes": 2608049,
       "name": "tws-2023-09"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202310.pmtiles",
-      "bytes": 2577681,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202310.pmtiles",
+      "bytes": 2577344,
       "name": "tws-2023-10"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202311.pmtiles",
-      "bytes": 2566258,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202311.pmtiles",
+      "bytes": 2566025,
       "name": "tws-2023-11"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202312.pmtiles",
-      "bytes": 2553529,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202312.pmtiles",
+      "bytes": 2554595,
       "name": "tws-2023-12"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202401.pmtiles",
-      "bytes": 2547667,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202401.pmtiles",
+      "bytes": 2547634,
       "name": "tws-2024-01"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202402.pmtiles",
-      "bytes": 2447860,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202402.pmtiles",
+      "bytes": 2448486,
       "name": "tws-2024-02"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202403.pmtiles",
-      "bytes": 2423383,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202403.pmtiles",
+      "bytes": 2422407,
       "name": "tws-2024-03"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202404.pmtiles",
-      "bytes": 2421667,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202404.pmtiles",
+      "bytes": 2422506,
       "name": "tws-2024-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202405.pmtiles",
-      "bytes": 2430549,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202405.pmtiles",
+      "bytes": 2429954,
       "name": "tws-2024-05"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202406.pmtiles",
-      "bytes": 2502262,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202406.pmtiles",
+      "bytes": 2500766,
       "name": "tws-2024-06"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202407.pmtiles",
-      "bytes": 2579097,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202407.pmtiles",
+      "bytes": 2578229,
       "name": "tws-2024-07"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202408.pmtiles",
-      "bytes": 2567233,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202408.pmtiles",
+      "bytes": 2567777,
       "name": "tws-2024-08"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202409.pmtiles",
-      "bytes": 2553404,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202409.pmtiles",
+      "bytes": 2553087,
       "name": "tws-2024-09"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202410.pmtiles",
-      "bytes": 2513091,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202410.pmtiles",
+      "bytes": 2514352,
       "name": "tws-2024-10"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202411.pmtiles",
-      "bytes": 2513823,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202411.pmtiles",
+      "bytes": 2513691,
       "name": "tws-2024-11"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202412.pmtiles",
-      "bytes": 2539020,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202412.pmtiles",
+      "bytes": 2538411,
       "name": "tws-2024-12"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202501.pmtiles",
-      "bytes": 2541193,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202501.pmtiles",
+      "bytes": 2540520,
       "name": "tws-2025-01"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202502.pmtiles",
-      "bytes": 2497980,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202502.pmtiles",
+      "bytes": 2496829,
       "name": "tws-2025-02"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202503.pmtiles",
-      "bytes": 2517642,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202503.pmtiles",
+      "bytes": 2517037,
       "name": "tws-2025-03"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202504.pmtiles",
-      "bytes": 2464496,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202504.pmtiles",
+      "bytes": 2464561,
       "name": "tws-2025-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202505.pmtiles",
-      "bytes": 2458401,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202505.pmtiles",
+      "bytes": 2456835,
       "name": "tws-2025-05"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202506.pmtiles",
-      "bytes": 2512306,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202506.pmtiles",
+      "bytes": 2513249,
       "name": "tws-2025-06"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202507.pmtiles",
-      "bytes": 2597821,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202507.pmtiles",
+      "bytes": 2596177,
       "name": "tws-2025-07"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202508.pmtiles",
-      "bytes": 2592228,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202508.pmtiles",
+      "bytes": 2593482,
       "name": "tws-2025-08"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202509.pmtiles",
-      "bytes": 2553284,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202509.pmtiles",
+      "bytes": 2553972,
       "name": "tws-2025-09"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202510.pmtiles",
-      "bytes": 2533020,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202510.pmtiles",
+      "bytes": 2533530,
       "name": "tws-2025-10"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202511.pmtiles",
-      "bytes": 2547610,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202511.pmtiles",
+      "bytes": 2546814,
       "name": "tws-2025-11"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202512.pmtiles",
-      "bytes": 2574772,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202512.pmtiles",
+      "bytes": 2574735,
       "name": "tws-2025-12"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202601.pmtiles",
-      "bytes": 2517383,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202601.pmtiles",
+      "bytes": 2515435,
       "name": "tws-2026-01"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202602.pmtiles",
-      "bytes": 2552414,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202602.pmtiles",
+      "bytes": 2553424,
       "name": "tws-2026-02"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202603.pmtiles",
-      "bytes": 2515564,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202603.pmtiles",
+      "bytes": 2515133,
       "name": "tws-2026-03"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202604.pmtiles",
-      "bytes": 2472856,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202604.pmtiles",
+      "bytes": 2470621,
       "name": "tws-2026-04"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202605.pmtiles",
-      "bytes": 2462791,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202605.pmtiles",
+      "bytes": 2461353,
       "name": "tws-2026-05"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202606.pmtiles",
-      "bytes": 2551237,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202606.pmtiles",
+      "bytes": 2549448,
       "name": "tws-2026-06"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202607.pmtiles",
-      "bytes": 2609505,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202607.pmtiles",
+      "bytes": 2610108,
       "name": "tws-2026-07"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202608.pmtiles",
-      "bytes": 2593038,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202608.pmtiles",
+      "bytes": 2591838,
       "name": "tws-2026-08"
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_202609.pmtiles",
-      "bytes": 2575345,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202609.pmtiles",
+      "bytes": 2573721,
       "name": "tws-2026-09"
     },
     {
+      "kind": "raster-pmtiles",
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_202610.pmtiles",
+      "bytes": 2564951,
+      "name": "tws-2026-10"
+    },
+    {
       "kind": "png",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_latest.png",
-      "bytes": 635223,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_latest.png",
+      "bytes": 634375,
       "name": "tws_latest",
       "bbox": [
         -180.0,
@@ -1585,14 +1591,14 @@
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_latest.pmtiles",
-      "bytes": 2575443,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_latest.pmtiles",
+      "bytes": 2565049,
       "name": "tws_latest-tiles"
     },
     {
       "kind": "png",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_mean24.png",
-      "bytes": 635995,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_mean24.png",
+      "bytes": 635780,
       "name": "tws_mean24",
       "bbox": [
         -180.0,
@@ -1603,14 +1609,14 @@
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_mean24.pmtiles",
-      "bytes": 2560733,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_mean24.pmtiles",
+      "bytes": 2560100,
       "name": "tws_mean24-tiles"
     },
     {
       "kind": "png",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_trend.png",
-      "bytes": 388248,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_trend.png",
+      "bytes": 389182,
       "name": "tws_trend",
       "bbox": [
         -180.0,
@@ -1621,13 +1627,13 @@
     },
     {
       "kind": "raster-pmtiles",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/tws_trend.pmtiles",
-      "bytes": 1561857,
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/tws_trend.pmtiles",
+      "bytes": 1564366,
       "name": "tws_trend-tiles"
     },
     {
       "kind": "json",
-      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20261201T2327/series/",
+      "url": "https://pub-666b3b31460b4674b7a6d091cd74fed7.r2.dev/groundwater/20270101T1325/series/",
       "bytes": 0,
       "name": "series-blocks"
     },
@@ -1695,6 +1701,7 @@
   "failures": 0,
   "sample": false,
   "versions": [
+    "20270101T1325",
     "20261201T2327",
     "20261101T1140",
     "20261001T1122",
